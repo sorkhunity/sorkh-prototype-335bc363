@@ -70,7 +70,7 @@ export default function App() {
       
       let parsed;
       try {
-        const cleaned = response.replace(/```json/g, '').replace(/\`\`\`/g, '').trim();
+        const cleaned = response.replace(new RegExp(String.fromCharCode(96,96,96) + "json", "g"), "").replace(new RegExp(String.fromCharCode(96,96,96), "g"), "").trim();
         parsed = JSON.parse(cleaned);
       } catch {
         parsed = {
