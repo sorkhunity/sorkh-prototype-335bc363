@@ -1,2 +1,8 @@
-# sorkh-prototype-335bc363
-هوش مصنوعی — built with Sorkh.app
+# هوش مصنوعی
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
