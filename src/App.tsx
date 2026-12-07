@@ -176,7 +176,7 @@ export default function App() {
 
           <div className="flex items-center gap-3">
             {/* OrganizationServices Mandatory Integration */}
-            <OrganizationServices business="استارتاپ هوش مصنوعی و آموزش دیجیتال" className="bg-slate-800 text-white border-slate-700 hover:bg-slate-700" />
+            <OrganizationServices business="وزارت آموزش و پرورش و دانشگاه شریف" className="bg-slate-800 text-white border-slate-700 hover:bg-slate-700 font-bold" />
 
             <div className="hidden items-center gap-3 rounded-xl bg-slate-800/80 px-3 py-1.5 border border-slate-700 sm:flex">
               <div className="flex items-center gap-1.5 text-[#FF5722] font-bold text-sm">
